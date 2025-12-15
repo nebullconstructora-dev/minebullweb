@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Constructora NEBUL | Constructora Ricardo Núñez Llanos</title>
+  <meta name="description" content="Constructora NEBUL - Construcción, arquitectura, remodelaciones y proyectos inmobiliarios en Región de Valparaíso." />
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Fondo interactivo -->
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <!-- Botones flotantes -->
+  <div class="fab-stack" aria-label="Accesos rápidos">
+    <a class="fab fab-wa" target="_blank"
+      href="https://wa.me/56976451251?text=Hola%20Constructora%20NEBUL,%20quisiera%20una%20cotizaci%C3%B3n."
+      aria-label="WhatsApp">💬</a>
+
+    <a class="fab fab-ig" target="_blank"
+      href="https://www.instagram.com/nebulconstructora"
+      aria-label="Instagram">IG</a>
+
+    <a class="fab fab-mail"
+      href="mailto:nebulconstructora@gmail.com?subject=Cotizaci%C3%B3n%20desde%20la%20web"
+      aria-label="Correo">@</a>
+  </div>
+
+  <header class="main-header" id="inicio">
+    <div class="container header-container">
+      <a class="brand" href="#inicio" aria-label="Inicio">
+        <img class="brand-logo" src="assets/logo.jpg" alt="Logo Constructora NEBUL" />
+        <div class="brand-text">
+          <span class="brand-name">Constructora NEBUL</span>
+          <span class="brand-sub">Constructora Ricardo Núñez Llanos e.i.r.l</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <button class="nav-toggle" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#quienes-somos">Quiénes somos</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#contacto">Cotización</a></li>
+          <li class="nav-cta">
+            <a target="_blank" href="https://wa.me/56976451251?text=Hola%20Constructora%20NEBUL,%20quisiera%20una%20cotizaci%C3%B3n.">WhatsApp</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Indicador de scroll -->
+    <div class="scroll-progress" aria-hidden="true">
+      <div class="scroll-progress-bar" id="scrollBar"></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="chip">Región de Valparaíso · Chile</div>
+          <h1>Construcción + Arquitectura con enfoque moderno, rápido y profesional.</h1>
+          <p class="lead">
+            Somos <strong>Constructora NEBUL</strong>: microempresa con equipamiento profesional, herramientas de alto rendimiento
+            y soluciones integrales desde la idea hasta la obra terminada.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contacto">Cotizar ahora</a>
+            <a class="btn btn-outline" target="_blank"
+              href="https://wa.me/56976451251?text=Hola%20Constructora%20NEBUL,%20quisiera%20una%20cotizaci%C3%B3n.">Hablar por WhatsApp</a>
+          </div>
+
+          <div class="hero-links">
+            <a target="_blank" href="https://www.instagram.com/nebulconstructora">Instagram</a>
+            <a target="_blank" href="https://www.habitissimo.cl/">Habitissimo (Nebul Constructora)</a>
+            <a href="mailto:nebulconstructora@gmail.com?subject=Cotizaci%C3%B3n%20desde%20la%20web">Correo</a>
+          </div>
+        </div>
+
+        <div class="hero-panel reveal">
+          <div class="hero-panel-top">
+            <img class="hero-panel-logo" src="assets/logo.jpg" alt="Logo NEBUL" />
+            <div>
+              <div class="kicker">Constructora Ricardo Núñez Llanos e.i.r.l</div>
+              <div class="muted">RUT: 77.365.467-0</div>
+            </div>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <div class="metric-title">Enfoque</div>
+              <div class="metric-value">Integral</div>
+            </div>
+            <div class="metric">
+              <div class="metric-title">Tecnología</div>
+              <div class="metric-value">Moderna</div>
+            </div>
+            <div class="metric">
+              <div class="metric-title">Atención</div>
+              <div class="metric-value">Rápida</div>
+            </div>
+          </div>
+
+          <ul class="checklist">
+            <li>Arquitectos y constructores civiles</li>
+            <li>Herramientas inalámbricas de larga duración</li>
+            <li>Precios accesibles y competitivos</li>
+            <li>Inicio a fin: diseño, permisos y ejecución</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS INTERACTIVOS -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Servicios (interactivos)</h2>
+          <p>Abre cada área para ver detalle + un “menú” interno con subservicios y foto referencial.</p>
+        </div>
+
+        <div class="service-accordion">
+
+          <!-- Construcción -->
+          <article class="service-item reveal" data-service="construccion">
+            <button class="service-head" type="button" aria-expanded="false">
+              <div class="service-left">
+                <div class="service-ico">🏗️</div>
+                <div>
+                  <h3>Construcción general</h3>
+                  <p>Viviendas, chalets, obras civiles y construcción en zonas complejas.</p>
+                </div>
+              </div>
+              <span class="chev">▾</span>
+            </button>
+
+            <div class="service-body" hidden>
+              <div class="service-body-grid">
+                <div class="service-tabs" role="tablist" aria-label="Subservicios Construcción">
+                  <button class="tab active" data-tab="c1" type="button">Viviendas</button>
+                  <button class="tab" data-tab="c2" type="button">Chalets</button>
+                  <button class="tab" data-tab="c3" type="button">Difícil acceso</button>
+                  <button class="tab" data-tab="c4" type="button">Obras civiles</button>
+                  <button class="tab" data-tab="c5" type="button">Industrial ligera</button>
+                </div>
+
+                <div class="service-content">
+                  <img class="service-img" src="assets/services/construccion.jpg" alt="Referencia construcción general" loading="lazy">
+                  <div class="service-text" id="construccionText">
+                    <h4 id="construccionTitle">Construcción de viviendas</h4>
+                    <p id="construccionDesc">Ejecución completa con control de calidad, planificación y terminaciones según estándar definido.</p>
+                    <ul id="construccionList">
+                      <li>Planificación y ejecución por etapas</li>
+                      <li>Coordinación de especialidades</li>
+                      <li>Terminaciones según presupuesto</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Remodelación -->
+          <article class="service-item reveal" data-service="remodelacion">
+            <button class="service-head" type="button" aria-expanded="false">
+              <div class="service-left">
+                <div class="service-ico">🏠</div>
+                <div>
+                  <h3>Remodelaciones y ampliaciones</h3>
+                  <p>Mejoras interiores/exteriores, casas y locales comerciales.</p>
+                </div>
+              </div>
+              <span class="chev">▾</span>
+            </button>
+
+            <div class="service-body" hidden>
+              <div class="service-body-grid">
+                <div class="service-tabs" role="tablist" aria-label="Subservicios Remodelación">
+                  <button class="tab active" data-tab="r1" type="button">Casa</button>
+                  <button class="tab" data-tab="r2" type="button">Local</button>
+                  <button class="tab" data-tab="r3" type="button">Ampliación</button>
+                  <button class="tab" data-tab="r4" type="button">Interior</button>
+                  <button class="tab" data-tab="r5" type="button">Exterior</button>
+                </div>
+
+                <div class="service-content">
+                  <img class="service-img" src="assets/services/remodelacion.jpg" alt="Referencia remodelaciones" loading="lazy">
+                  <div class="service-text" id="remodelacionText"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Arquitectura -->
+          <article class="service-item reveal" data-service="arquitectura">
+            <button class="service-head" type="button" aria-expanded="false">
+              <div class="service-left">
+                <div class="service-ico">📐</div>
+                <div>
+                  <h3>Arquitectura y diseño</h3>
+                  <p>Planos, renders 3D, proyectos completos y regularizaciones.</p>
+                </div>
+              </div>
+              <span class="chev">▾</span>
+            </button>
+
+            <div class="service-body" hidden>
+              <div class="service-body-grid">
+                <div class="service-tabs" role="tablist" aria-label="Subservicios Arquitectura">
+                  <button class="tab active" data-tab="a1" type="button">Planos</button>
+                  <button class="tab" data-tab="a2" type="button">Render 3D</button>
+                  <button class="tab" data-tab="a3" type="button">Proyecto</button>
+                  <button class="tab" data-tab="a4" type="button">Regularización</button>
+                  <button class="tab" data-tab="a5" type="button">Permisos</button>
+                </div>
+
+                <div class="service-content">
+                  <img class="service-img" src="assets/services/arquitectura.jpg" alt="Referencia arquitectura y diseño" loading="lazy">
+                  <div class="service-text" id="arquitecturaText"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Paisajismo -->
+          <article class="service-item reveal" data-service="paisajismo">
+            <button class="service-head" type="button" aria-expanded="false">
+              <div class="service-left">
+                <div class="service-ico">🌿</div>
+                <div>
+                  <h3>Paisajismo y exteriores</h3>
+                  <p>Áreas verdes, jardines, terrazas y obras exteriores.</p>
+                </div>
+              </div>
+              <span class="chev">▾</span>
+            </button>
+
+            <div class="service-body" hidden>
+              <div class="service-body-grid">
+                <div class="service-tabs" role="tablist" aria-label="Subservicios Paisajismo">
+                  <button class="tab active" data-tab="p1" type="button">Diseño</button>
+                  <button class="tab" data-tab="p2" type="button">Jardines</button>
+                  <button class="tab" data-tab="p3" type="button">Obras exteriores</button>
+                </div>
+
+                <div class="service-content">
+                  <img class="service-img" src="assets/services/paisajismo.jpg" alt="Referencia paisajismo" loading="lazy">
+                  <div class="service-text" id="paisajismoText"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Inmobiliario -->
+          <article class="service-item reveal" data-service="inmobiliario">
+            <button class="service-head" type="button" aria-expanded="false">
+              <div class="service-left">
+                <div class="service-ico">🏡</div>
+                <div>
+                  <h3>Proyectos inmobiliarios</h3>
+                  <p>Casas en venta, venta en verde y desarrollo completo con el cliente.</p>
+                </div>
+              </div>
+              <span class="chev">▾</span>
+            </button>
+
+            <div class="service-body" hidden>
+              <div class="service-body-grid">
+                <div class="service-tabs" role="tablist" aria-label="Subservicios Inmobiliario">
+                  <button class="tab active" data-tab="i1" type="button">Venta directa</button>
+                  <button class="tab" data-tab="i2" type="button">En verde</button>
+                  <button class="tab" data-tab="i3" type="button">Terreno + diseño</button>
+                  <button class="tab" data-tab="i4" type="button">Cliente participa</button>
+                </div>
+
+                <div class="service-content">
+                  <img class="service-img" src="assets/services/inmobiliario.jpg" alt="Referencia inmobiliario" loading="lazy">
+                  <div class="service-text" id="inmobiliarioText"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIÉNES SOMOS -->
+    <section class="section section-alt" id="quienes-somos">
+      <div class="container about-grid">
+        <div class="reveal">
+          <h2>Quiénes somos</h2>
+          <p class="muted">
+            <strong>Constructora NEBUL</strong> es una microempresa moderna, innovadora y accesible.
+            Trabajamos con <strong>arquitectos y constructores civiles</strong>, herramientas automatizadas e inalámbricas,
+            y un enfoque de servicios <strong>integrales de inicio a fin</strong>.
+          </p>
+          <p class="muted">
+            Atendemos en <strong>Región de Valparaíso y alrededores</strong>, incluyendo zonas de difícil acceso.
+          </p>
+        </div>
+
+        <div class="about-cards reveal">
+          <div class="mini-card">Equipo rápido, eficiente y profesional</div>
+          <div class="mini-card">Equipamiento automatizado y alto rendimiento</div>
+          <div class="mini-card">Tecnologías nuevas e innovadoras</div>
+          <div class="mini-card">Precios accesibles y competitivos</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS CON GALERÍA -->
+    <section class="section" id="proyectos">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Nuestros proyectos</h2>
+          <p>Galería referencial (sube tus fotos reales en /assets/projects/ para reemplazar).</p>
+        </div>
+
+        <div class="gallery">
+          <button class="gitem reveal" data-full="assets/projects/p1.jpg" aria-label="Abrir proyecto 1">
+            <img src="assets/projects/p1.jpg" alt="Proyecto 1" loading="lazy" />
+            <span class="gcap">Vivienda</span>
+          </button>
+          <button class="gitem reveal" data-full="assets/projects/p2.jpg" aria-label="Abrir proyecto 2">
+            <img src="assets/projects/p2.jpg" alt="Proyecto 2" loading="lazy" />
+            <span class="gcap">Remodelación</span>
+          </button>
+          <button class="gitem reveal" data-full="assets/projects/p3.jpg" aria-label="Abrir proyecto 3">
+            <img src="assets/projects/p3.jpg" alt="Proyecto 3" loading="lazy" />
+            <span class="gcap">Local comercial</span>
+          </button>
+          <button class="gitem reveal" data-full="assets/projects/p4.jpg" aria-label="Abrir proyecto 4">
+            <img src="assets/projects/p4.jpg" alt="Proyecto 4" loading="lazy" />
+            <span class="gcap">Exterior</span>
+          </button>
+          <button class="gitem reveal" data-full="assets/projects/p5.jpg" aria-label="Abrir proyecto 5">
+            <img src="assets/projects/p5.jpg" alt="Proyecto 5" loading="lazy" />
+            <span class="gcap">Inmobiliario</span>
+          </button>
+          <button class="gitem reveal" data-full="assets/projects/p6.jpg" aria-label="Abrir proyecto 6">
+            <img src="assets/projects/p6.jpg" alt="Proyecto 6" loading="lazy" />
+            <span class="gcap">Industrial ligero</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section section-alt" id="contacto">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <h2>Cotización rápida</h2>
+          <p class="muted">Cuéntanos tu proyecto y te contactamos a la brevedad.</p>
+
+          <div class="contact-data">
+            <div><span class="muted">Teléfono:</span> <a target="_blank" href="https://wa.me/56976451251">+56 9 7645 1251</a></div>
+            <div><span class="muted">Correo:</span> <a href="mailto:nebulconstructora@gmail.com">nebulconstructora@gmail.com</a></div>
+            <div><span class="muted">Instagram:</span> <a target="_blank" href="https://www.instagram.com/nebulconstructora">@nebulconstructora</a></div>
+            <div><span class="muted">Zona:</span> Región de Valparaíso y alrededores</div>
+          </div>
+
+          <div class="contact-actions">
+            <a class="btn btn-primary" target="_blank"
+              href="https://wa.me/56976451251?text=Hola%20Constructora%20NEBUL,%20quisiera%20una%20cotizaci%C3%B3n.">WhatsApp</a>
+            <a class="btn btn-outline" target="_blank" href="https://www.habitissimo.cl/">Habitissimo</a>
+          </div>
+        </div>
+
+        <div class="form-card reveal">
+          <h3>Formulario</h3>
+          <form id="quote-form" novalidate>
+            <div class="fg">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" type="text" required placeholder="Ej: Ricardo Núñez" />
+            </div>
+            <div class="fg">
+              <label for="email">Correo</label>
+              <input id="email" name="email" type="email" required placeholder="tu@correo.cl" />
+            </div>
+            <div class="fg">
+              <label for="telefono">Teléfono / WhatsApp</label>
+              <input id="telefono" name="telefono" type="tel" required placeholder="+56 9 ..." />
+            </div>
+            <div class="fg">
+              <label for="servicio">Servicio</label>
+              <select id="servicio" name="servicio" required>
+                <option value="">Selecciona</option>
+                <option value="Construcción general">Construcción general</option>
+                <option value="Remodelaciones y ampliaciones">Remodelaciones y ampliaciones</option>
+                <option value="Arquitectura y diseño">Arquitectura y diseño</option>
+                <option value="Paisajismo y exteriores">Paisajismo y exteriores</option>
+                <option value="Proyectos inmobiliarios">Proyectos inmobiliarios</option>
+              </select>
+            </div>
+            <div class="fg">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Cuéntanos tu proyecto..."></textarea>
+            </div>
+            <button class="btn btn-primary btn-full" type="submit">Enviar</button>
+            <p class="form-message" id="form-message"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL GALERÍA -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <button class="modal-close" id="modalClose" aria-label="Cerrar">✕</button>
+    <img id="modalImg" alt="Imagen ampliada" />
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Constructora NEBUL</div>
+        <div class="muted">Constructora Ricardo Núñez Llanos e.i.r.l · RUT 77.365.467-0</div>
+      </div>
+      <div class="muted">© <span id="year"></span> · Región de Valparaíso · Chile</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
